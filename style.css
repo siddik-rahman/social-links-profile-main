@@ -1,0 +1,141 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Inter", sans-serif;
+   
+}
+body {
+    background-color:hsl(0, 0%, 12%);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+   
+
+   
+
+
+}
+.container {
+    background-color:hsl(0, 0%, 8%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width:90%;
+    height:600px;
+    margin: 20px auto;
+    
+
+}
+.profile-card {
+    background-color:hsl(0, 0%, 12%);
+    color:hsl(0, 0%, 100%);
+    padding:1.5rem;
+    border-radius:10px;
+    display:flex;
+    flex-direction:column;
+    gap:1rem;
+    max-height:800px;
+    width:300px;
+    text-align:center;
+   
+}
+.profile-card header {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    
+}
+.profile-card header img {
+    width:80px;
+    border-radius:50%;
+}
+.profile-card header h1 {
+    font-size:1.3rem;
+    font-weight:700;
+    margin-top:30px;
+
+}
+.profile-card header p {
+    font-size:14px;
+    color:hsl(75, 94%, 57%);
+}
+.profile-card p {
+    font-size:14px;
+    text-align:center;
+    color:hsl(0, 0%, 75%);
+    margin-top:10px;
+}
+.profile-card .social-links {
+    display:flex;
+    justify-content: center;
+   
+}
+.profile-card .social-links ul {
+   list-style-type: none;
+  
+}
+.profile-card .social-links li {
+    display:block;
+    font-size:12px;
+    margin-bottom:0.5rem;
+    background-color:hsl(0, 0%, 20%);
+    padding:0.8rem 1rem;
+    border-radius:10px;
+    width:200px;
+    text-align:center;
+    
+   
+}
+.profile-card .social-links  li a {
+   text-decoration:none;
+    color:hsl(0, 0%, 100%);
+    font-weight: 600;
+    font-size:12px;  
+    
+}
+.attribution {
+    font-size:11px;
+    text-align: center;
+    margin-top:20px;
+    display:none;
+  }
+  .attribution a {
+    color: hsl(228, 45%, 44%);
+  }
+/* Responsive design */
+@media (max-width:375px) {
+
+    
+    .profile-card {
+        width:280px;
+    }
+    .profile-card header h1 {
+        font-size:1rem;
+    }
+    .profile-card header p {
+        font-size:12px;
+    }
+    .profile-card p {
+        font-size:12px;
+    }
+    .profile-card .social-links li {
+        font-size:10px;
+        padding:0.6rem 0.8rem;
+    }
+    .profile-card .social-links li a {
+        font-size:10px;
+    }
+
+     
+    
+}
+@media (min-width:376px) and (max-width:1440px) {
+    .profile-card {
+        width:300px;
+    }
+  
+}
+
+
